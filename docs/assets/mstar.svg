@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="tile" x1=".15" y1="0" x2=".7" y2="1">
+      <stop stop-color="#223552"/><stop offset=".47" stop-color="#101933"/><stop offset="1" stop-color="#070c1e"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#91bed6" stop-opacity=".6"/><stop offset=".33" stop-color="#304669" stop-opacity=".3"/><stop offset="1" stop-color="#637cce" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#167ae0" stop-opacity=".54"/><stop offset="1" stop-color="#2356d5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="left" x1=".8" y1=".04" x2=".25" y2="1">
+      <stop stop-color="#059ca7"/><stop offset=".32" stop-color="#1ee1c2"/><stop offset="1" stop-color="#8fffe4"/>
+    </linearGradient>
+    <linearGradient id="right" x1=".26" y1=".07" x2=".7" y2=".96">
+      <stop stop-color="#293ba7"/><stop offset=".43" stop-color="#455cfb"/><stop offset="1" stop-color="#9584ff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".1" y1=".1" x2=".9" y2=".92">
+      <stop stop-color="#c8fff8"/><stop offset=".35" stop-color="#60efe9"/><stop offset="1" stop-color="#0793d5"/>
+    </linearGradient>
+    <linearGradient id="rise" x1=".82" y1=".05" x2=".3" y2="1">
+      <stop stop-color="#abfaff"/><stop offset=".44" stop-color="#46c8ff"/><stop offset="1" stop-color="#337afa"/>
+    </linearGradient>
+    <linearGradient id="star" x2=".3" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#b8f6ff"/>
+    </linearGradient>
+    <path id="base" d="M512 100C701 100 790 98 857 165S924 321 924 512 924 792 857 859 701 924 512 924 234 926 167 859 100 703 100 512 100 232 167 165 323 100 512 100Z"/>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <use href="#base" transform="translate(0 14)" fill="#010617" opacity=".38" filter="url(#blur)"/>
+  <use href="#base" fill="url(#tile)" stroke="url(#rim)" stroke-width="5"/>
+  <ellipse cx="512" cy="500" rx="410" ry="403" fill="url(#glow)"/>
+  <path fill="url(#left)" d="M197 718 280 374Q287 345 316 345H366L410 492 351 736Q347 752 329 752H222Q189 752 197 718Z"/>
+  <path fill="url(#right)" d="M827 718 744 374Q737 345 708 345H658L614 492 673 736Q677 752 695 752H802Q835 752 827 718Z"/>
+  <path fill="url(#fold)" d="M280 374Q287 345 316 345H362Q386 345 400 366L581 635 541 695Q512 735 483 695L319 444Q292 402 280 374Z"/>
+  <path fill="url(#rise)" d="M744 374Q737 345 708 345H662Q638 345 624 366L437 625 483 695Q512 735 541 695L705 444Q732 402 744 374Z"/>
+  <path fill="#ffffff" opacity=".25" d="M437 625 624 366Q638 345 662 345H708Q737 345 744 374Q734 350 707 350H663Q642 350 628 370L441 631Z"/>
+  <path fill="url(#star)" d="M505 216Q512 195 519 216L539 276Q543 289 556 293L616 313Q637 320 616 327L556 347Q543 351 539 364L519 424Q512 445 505 424L485 364Q481 351 468 347L408 327Q387 320 408 313L468 293Q481 289 485 276Z"/>
+</svg>
