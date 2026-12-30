@@ -68,3 +68,11 @@ function draw() {
   }
 }
 new ResizeObserver(draw).observe(canvas);
+
+const manualUpdate = document.querySelector('#manual-update');
+function revealInstructions() {
+  if (location.hash === '#manual-update') manualUpdate.open = true;
+}
+window.addEventListener('hashchange', revealInstructions);
+document.querySelector('aside a').addEventListener('click', () => { manualUpdate.open = true; });
+revealInstructions();

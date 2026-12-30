@@ -46,7 +46,7 @@ p{color:var(--muted);text-wrap:pretty}
 .bar i{border-radius:50%;background:#ff605c;width:2cqw;height:2cqw}
 .bar i:nth-child(2){background:#ffbd44}.bar i:nth-child(3){background:#00ca4e;margin-right:1cqw}
 .zoom,form button{background:#101825;border:1px solid #ffffff38;display:grid;place-items:center;width:40px;height:40px;border-radius:50%}
-.zoom{position:absolute;right:12px;bottom:12px;opacity:0;transition:opacity .18s}
+.zoom{position:absolute;right:12px;top:12px;opacity:0;transition:opacity .18s}
 .window:hover .zoom,.window:focus-visible .zoom{opacity:1}
 h2{font-size:clamp(34px,3.6vw,46px);line-height:1.15;letter-spacing:-.045em}
 .block{padding:92px 0;border-top:1px solid var(--line)}
@@ -100,3 +100,25 @@ header{height:70px}.brand{font-size:21px;gap:4px}.brand img{width:41px;height:41
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 #download .notice{margin-top:20px;padding:12px 14px;border-radius:12px;background:#fdbb4810;color:#ffdb9f;font-size:14px;line-height:1.5}
+
+.release-link,.kicker{font-size:15px;font-weight:600;color:var(--mint)}
+.release-link{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid #69f2d93d;border-radius:24px;background:#12313299;margin-bottom:22px}
+.release-link:hover{background:#175252}
+.release-link svg{width:16px}
+#updates h2{margin:14px 0 24px}
+#updates p{max-width:480px;margin-bottom:20px;font-size:18px}
+#updates .how{margin-top:6px;color:var(--mint)}
+#updates .window{grid-row:1;grid-column:1;box-shadow:0 35px 70px #02061190,0 0 95px #6d56fe22}
+aside{display:flex;align-items:start;gap:18px;margin-top:36px;border:1px solid #69f2d933;padding:22px;background:#69f2d909;border-radius:16px}
+aside svg{flex:none;color:var(--mint);margin-top:3px}
+p a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+#manual-update{scroll-margin-top:24px}
+@media(max-width:850px){
+#updates .window{grid-row:auto}
+#updates p{font-size:16px}
+}
+@media(max-width:520px){
+aside{padding:18px;gap:10px}
+aside svg{display:none}
+#asset .cta{font-size:15px;padding:14px 6px;gap:6px}
+}
